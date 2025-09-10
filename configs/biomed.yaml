@@ -1,0 +1,8 @@
+domain: biomed
+num_candidates: 200
+temperature: 0.8
+background_corpus: data/biomed/background_corpus.txt
+lambda: 0.6
+alpha_init: 0.5
+k: 20
+seed: 42

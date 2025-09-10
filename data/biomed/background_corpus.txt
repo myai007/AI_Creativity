@@ -1,0 +1,3 @@
+Gene functions such as cell cycle, DNA repair, apoptosis, signal transduction, immune response, metabolism.
+Text co-occurrence and pathway analogies are used in hypothesis generation.
+Ontologies describe biological processes and interactions.

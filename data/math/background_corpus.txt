@@ -1,0 +1,4 @@
+We consider integer sequences and properties related to parity and primality.
+Classical conjectures often relate to Fibonacci and prime structures.
+Graph invariants like chromatic number and degree sequences appear.
+Combinatorial identities and modular arithmetic patterns are observed.
